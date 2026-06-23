@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Invena - Business Solution</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/css.css">
+</head>
+
+<body>
+
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-box">
+            <input type="text" placeholder="Search by keyword or #" />
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <button class="search-close" id="closeSearch">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <!-- ================= TOP BAR ================= -->
+    <div class="topbar">
+        <div class="container flex between">
+            <div class="top-left">
+                <span><i class="fa-solid fa-envelope"></i> support@invena.com</span>
+                <span><i class="fa-regular fa-clock"></i> Working: 8:00am - 5:00pm</span>
+            </div>
+
+            <div class="top-right">
+                <a href="#">Company news</a>
+                <a href="#">Faq</a>
+                <a href="#">Contact</a>
+                <span class="social">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-linkedin-in"></i>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="header">
+        <div class="container nav-wrap">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="images/logo.png" alt="">
+            </div>
+
+            <!-- MENU -->
+            <nav class="main-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Service</a>
+                <a href="#projects">Project</a>
+                <a href="#blog">Blog</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <!-- ACTIONS -->
+            <div class="nav-actions">
+                <button class="icon-btn" id="openSearch">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="quote-btn">Get Quote</button>
+                <button class="icon-btn" id="openMenu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+
+
+    <!-- ================= HERO SLIDER ================= -->
+    <section class="hero">
+
+        <div class="slides">
+
+            <div class="slide active" style="background-image:url('images/banner1.png');"></div>
+
+            <div class="slide" style="background-image:url('images/banner2.png');"></div>
+
+            <div class="slide" style="background-image:url('images/banner3.png');"></div>
+
+        </div>
+
+        <!-- overlay -->
+        <div class="overlay"></div>
+
+        <!-- content -->
+        <div class="hero-content">
+            <p class="welcome">WELCOME! START GROWING YOUR BUSINESS TODAY</p>
+
+            <h1>
+                Best Solutions Intro for Your Business
+            </h1>
+
+            <p class="desc">
+                Porttitor ornar e fermentum aliquam pharetra facilisis gravida risus suscipit. Dui feugiat fusce conubia ridiculus tristique parturient
+            </p>
+
+            <a href="#" class="hero-btn">Get Consultant</a>
+        </div>
+
+        <!-- arrows -->
+        <button class="arrow left" id="prev"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="arrow right" id="next"><i class="fa-solid fa-chevron-right"></i></button>
+
+    </section>
+
+    <!-- ===== SIDE MENU ===== -->
+    <div class="side-menu" id="sideMenu">
+
+        <button class="side-close" id="closeMenu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="side-logo">
+            <img src="images/logo.png" alt="">
+        </div>
+
+        <nav class="side-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Service</a>
+            <a href="#projects">Project</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <p class="side-text">
+            We must explain to you how all seds this mistakes idea denouncing pleasures and praising account. All seds this mistakens idea denouncing pleasures.
+        </p>
+
+        <h4>Get In Touch</h4>
+
+        <ul class="side-contact">
+            <li><i class="fa-solid fa-phone"></i> +880123456789</li>
+            <li><i class="fa-solid fa-envelope"></i> example@gmail.com</li>
+            <li><i class="fa-solid fa-globe"></i> www.webexample.com</li>
+            <li><i class="fa-solid fa-location-dot"></i> 13/A, New Pro State, NYC</li>
+        </ul>
+
+        <div class="side-socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <section class="about-section">
+        <div class="container">
+            <div class="about-wrapper">
+
+                <!-- LEFT IMAGE AREA -->
+                <div class="about-images">
+                    <img src="images/about-ban.png" alt="About Image" class="about-main" id="abt-img-ban">
+                    <img src="images/about-left-float.png" class="about-shape-left" alt="">
+
+                    <div class="experience-box">
+                        <h2 class="about-counter" data-target="25">0+</h2>
+                        <p>Year of experience</p>
+                    </div>
+
+                    <img src="images/about-above.png" alt="Team Work" class="about-small">
+                </div>
+
+                <!-- RIGHT CONTENT -->
+                <div class="about-content">
+                    <span class="bg-text">About Us</span>
+                    <span class="subtitle">MORE ABOUT US</span>
+                    <h2>Empowering You to Feel<br>Your Best Every Day</h2>
+
+                    <div class="about-info-row">
+                        <p>
+                            Porttitor ornare fermentum aliquam pharetra ut facilisis gravida risus suscipit, dui feugiat fusce conubia ridiculus tristique parturient natoque vulputate risus.
+                        </p>
+
+                        <ul class="about-list">
+                            <li><i class="fa fa-check"></i> 24/7 Call Services Available</li>
+                            <li><i class="fa fa-check"></i> Great Skilled Consultant</li>
+                            <li><i class="fa fa-check"></i> Expert Team Members</li>
+                        </ul>
+                    </div>
+
+                    <div class="about-bottom-row">
+                        <div class="call-box">
+                            <div class="call-icon">
+                                <i class="fa fa-volume-control-phone"></i>
+                            </div>
+                            <div class="call-text">
+                                <span>Call us anytime</span>
+                                <strong>+256 56778.5678</strong>
+                            </div>
+                        </div>
+                        <div class="divider"></div>
+                        <div class="signature-wrapper">
+                            <img src="images/about-sign.png" alt="Signature" class="signature">
+                            <img src="images/about-float-right.png" alt="Floating Pattern" class="signature-bg">
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <section class="services-section">
+        <div class="container">
+            <span class="bg-text-services">Services</span>
+            <!-- Background text -->
+            <div class="section-header">
+                <span class="subtitle">OUR SERVICE</span>
+                <h2>High Quality Services</h2>
+            </div>
+        </div>
+        <div class="service-full-width-bg">
+            <div class="container">
+                <div class="services-slider">
+                    <div class="services-wrapper">
+                        <div class="service-box">
+                            <img src="images/service1-2.png" alt="">
+                            <div class="service-content">
+                                <h3>Business Goal</h3>
+                                <p>
+                                    Sagittis himos pulvinar morb socis laoreet posuere enim non auctor etiam pretium libero
+                                </p>
+                                <a href="#" class="read-more"><i class="fa-solid fa-arrow-right"></i> Read More</a>
+                            </div>
+                        </div>
+
+                        <div class="service-box">
+                            <img src="images/service1-2.png" alt="">
+                            <div class="service-content">
+                                <h3>Business Planning</h3>
+                                <p>
+                                    Sagittis himos pulvinar morb socis laoreet posuere enim non auctor etiam pretium libero
+                                </p>
+                                <a href="#" class="read-more"><i class="fa-solid fa-arrow-right"></i> Read More</a>
+                            </div>
+                        </div>
+
+                        <div class="service-box">
+                            <img src="images/service3.png" alt="">
+                            <div class="service-content">
+                                <h3>Process Development</h3>
+                                <p>
+                                    Sagittis himos pulvinar morb socis laoreet posuere enim non auctor etiam pretium libero
+                                </p>
+                                <a href="#" class="read-more"><i class="fa-solid fa-arrow-right"></i> Read More</a>
+                            </div>
+                        </div>
+
+                        <div class="service-box">
+                            <img src="images/service4.png" alt="">
+                            <div class="service-content">
+                                <h3>Strategy & Planning</h3>
+                                <p>
+                                    Sagittis himos pulvinar morb socis laoreet posuere enim non auctor etiam pretium libero
+                                </p>
+                                <a href="#" class="read-more"><i class="fa-solid fa-arrow-right"></i> Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="services-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                    <span class="dot" data-index="3"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-overlay"></div>
+
+        <div class="container cta-content">
+            <h2>
+                Let's discuss about how we can help<br> make your business better
+            </h2>
+
+            <a href="#" class="cta-btn">Lets Work Together</a>
+        </div>
+    </section>
+
+    <section class="business-section">
+        <span class="bg-text-business">Business Goal</span>
+        <div class="container business-wrapper">
+
+            <!-- LEFT CONTENT -->
+            <div class="business-content">
+
+                <span class="subtitle">JUST A CONSULTANCY</span>
+                <h2>We know how to manage<br>business globally</h2>
+
+                <div class="business-feature">
+                    <div class="feature-icon">
+                        <img src="images/consultancy-icon1.png" alt="">
+                    </div>
+                    <div>
+                        <h4>Best Business Consulting</h4>
+                        <p>
+                            Fusce condimentum mattis placerat odio donec lacus porta torquent, mauris gravida rutrum
+                        </p>
+                    </div>
+                </div>
+
+                <div class="business-feature">
+                    <div class="feature-icon">
+                        <img src="images/consultancy-icon2.png" alt="">
+                    </div>
+                    <div>
+                        <h4>24/7 Customer Support</h4>
+                        <p>
+                            Fusce condimentum mattis placerat odio donec lacus porta torquent, mauris gravida rutrum
+                        </p>
+                    </div>
+                </div>
+
+                <div class="business-buttons">
+                    <a href="#" class="primary-btn">Contact Us</a>
+                    <a href="#" class="play-btn">
+                        <i class="fa-solid fa-play"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT IMAGES -->
+            <div class="business-images">
+                <img src="images/consultancy-bg.png" class="img-back" alt="">
+                <img src="images/consultancy-above.png" class="img-front" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container">
+            <div class="stat">
+                <div class="icon">
+                    <img src="images/counter-icon1.png" alt="Projects Icon">
+                </div>
+                <div class="info">
+                    <div class="number" data-target="199">0</div>
+                    <p>SUCCESSFUL<br>PROJECTS</p>
+                </div>
+            </div>
+            <div class="stat">
+                <div class="icon">
+                    <img src="images/counter-icon2.png" alt="Media Icon">
+                </div>
+                <div class="info">
+                    <div class="number" data-target="300">0</div>
+                    <p>MEDIA<br>ACTIVITIES</p>
+                </div>
+            </div>
+            <div class="stat">
+                <div class="icon">
+                    <img src="images/counter-icon3.png" alt="Experts Icon">
+                </div>
+                <div class="info">
+                    <div class="number" data-target="699">0</div>
+                    <p>SKILLED<br>EXPERTS</p>
+                </div>
+            </div>
+            <div class="stat">
+                <div class="icon">
+                    <img src="images/counter-icon4.png" alt="Clients Icon">
+                </div>
+                <div class="info">
+                    <div class="number" data-target="120">0</div>
+                    <p>HAPPY<br>CLIENTS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects-section">
+        <div class="container">
+
+            <div class="projects-header-row">
+                <div class="projects-header">
+                    <span class="bg-text">Projects</span>
+                    <h5>POPULAR PROJECTS</h5>
+                    <h2>Projects Our Completed Projects</h2>
+                </div>
+
+                <div class="carousel-dots projects-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+
+            <div class="projects-carousel">
+                <div class="carousel-track">
+                    <div class="project-slide">
+                        <div class="project-image">
+                            <img src="images/projects1-3.png" alt="">
+                            <div class="project-info">
+                                <h3>Business Growth</h3>
+                                <span>Business Strategy</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-slide">
+                        <div class="project-image">
+                            <img src="images/projects2.png" alt="">
+                            <div class="project-info">
+                                <h3>Startup Solution</h3>
+                                <span>Business Strategy</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-slide">
+                        <div class="project-image">
+                            <img src="images/projects1-3.png" alt="">
+                            <div class="project-info">
+                                <h3>Marketing Growth</h3>
+                                <span>Business Strategy</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trusted-clients">
+        <div class="clients-header">
+            <span></span>
+            <h4>OUR TRUSTED CLIENTS</h4>
+            <span></span>
+        </div>
+
+        <div class="clients-logos">
+            <img src="images/clients1-5.png" alt="Client">
+            <img src="images/clients2.png" alt="Client">
+            <img src="images/clients3.png" alt="Client">
+            <img src="images/clients4.png" alt="Client">
+            <img src="images/clients1-5.png" alt="Client">
+            <img src="images/clients6.png" alt="Client">
+        </div>
+    </section>
+
+    <section class="team-section">
+        <div class="container">
+            <!-- Header -->
+            <div class="team-header">
+                <h5 class="bg-text">Members</h5>
+                <span class="small-title">EXPERT MEMBERS</span>
+                <h2>Professionals Team</h2>
+            </div>
+
+            <!-- Carousel -->
+            <div class="team-carousel">
+                <div class="team-track">
+
+                    <div class="team-card">
+                        <div class="team-img">
+                            <img src="images/expert1.png" alt="">
+
+                            <div class="team-overlay">
+                                <span class="plus-icon">+</span>
+
+                                <div class="social-icons">
+                                    <a href="#"><i class="fab fa-youtube"></i></a>
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h4>Julian Wyat</h4>
+                        <p>Finance Manager</p>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-img">
+                            <img src="images/expert2.png" alt="">
+
+                            <div class="team-overlay">
+                                <span class="plus-icon">+</span>
+
+                                <div class="social-icons">
+                                    <a href="#"><i class="fab fa-youtube"></i></a>
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h4>Archer Graham</h4>
+                        <p>Founder</p>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-img">
+                            <img src="images/expert3.png" alt="">
+
+                            <div class="team-overlay">
+                                <span class="plus-icon">+</span>
+
+                                <div class="social-icons">
+                                    <a href="#"><i class="fab fa-youtube"></i></a>
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h4>Amelia Clover</h4>
+                        <p>Co-Founder</p>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-img">
+                            <img src="images/expert4.png" alt="">
+
+                            <div class="team-overlay">
+                                <span class="plus-icon">+</span>
+
+                                <div class="social-icons">
+                                    <a href="#"><i class="fab fa-youtube"></i></a>
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h4>Beckett Hayden</h4>
+                        <p>Deputy Manager</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Dots -->
+            <div class="team-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <section class="review-section">
+        <div class="container">
+            <div class="review-header">
+                <div class="review-header-left">
+                    <span class="bg-text">Reviews</span>
+                    <span class="small-title">OUR TESTIMONIAL</span>
+                    <h2>Our Client Reviews</h2>
+                </div>
+
+                <div class="review-arrows">
+                    <button class="review-arrow prev">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <span class="review-count">
+                        <span id="current">01</span> / 03
+                    </span>
+                    <button class="review-arrow next">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="review-carousel">
+                <div class="review-track">
+
+                    <!-- Review Card 1 -->
+                    <div class="review-card">
+                        <div class="review-image">
+                            <img src="images/reviews-img.png" alt="">
+                        </div>
+                        <div class="review-content">
+                            <p>
+                                I can't recommend The Gourmet Haven enough. It's a place for special occasions, date nights, or whenever you're in the mood for a culinary adventure. The combination of exceptional.
+                            </p>
+                            <h4>William Henry</h4>
+                            <span>Designer at <strong>Vertex Agency</strong></span>
+                        </div>
+                    </div>
+
+                    <!-- Review Card 2 -->
+                    <div class="review-card">
+                        <div class="review-image">
+                            <img src="images/reviews-img.png" alt="">
+                        </div>
+                        <div class="review-content">
+                            <p>
+                                Their professionalism and attention to detail truly exceeded our expectations. Highly recommended for growing businesses.
+                            </p>
+                            <h4>Sarah Parker</h4>
+                            <span>Marketing Lead at <strong>GrowthHub</strong></span>
+                        </div>
+                    </div>
+
+                    <!-- Review Card 3 -->
+                    <div class="review-card">
+                        <div class="review-image">
+                            <img src="images/reviews-img.png" alt="">
+                        </div>
+                        <div class="review-content">
+                            <p>
+                                A fantastic experience from start to finish. The team delivered exactly what we needed — and more.
+                            </p>
+                            <h4>David Miller</h4>
+                            <span>CEO at <strong>NextWave</strong></span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="appointment-section">
+        <div class="container">
+
+            <div class="appointment-wrapper">
+
+                <!-- LEFT CONTENT -->
+                <div class="appointment-content">
+                    <span class="bg-text">Hello</span>
+                    <span class="small-title">MAKE AN APPOINTMENT</span>
+                    <h2>Request a free quote</h2>
+
+                    <form class="appointment-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name">
+                            <input type="text" placeholder="Number">
+                        </div>
+
+                        <input type="email" placeholder="Your Email">
+                        <textarea placeholder="Type Your Message"></textarea>
+
+                        <button type="submit">Submit Message</button>
+                    </form>
+                </div>
+
+                <!-- RIGHT IMAGE -->
+                <div class="appointment-image">
+                    <img src="images/appointment.png" alt="Appointment">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-section">
+        <div class="container">
+
+            <!-- HEADER -->
+            <div class="blog-header">
+                <span class="bg-text">Blog</span>
+                <span class="small-title">BLOG & NEWS</span>
+                <h2>Recent blog post</h2>
+            </div>
+
+            <!-- BLOG GRID -->
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <span class="blog-meta">Business Solution / by David Dolean</span>
+                    <h3>Transforming Your Best Of Approach to Business</h3>
+                    <div class="blog-line"></div>
+                </div>
+                <div class="blog-card">
+                    <span class="blog-meta">Business Solution / by David Dolean</span>
+                    <h3>The quick settle tips of the new ages exist</h3>
+                    <div class="blog-line"></div>
+                </div>
+                <div class="blog-card">
+                    <span class="blog-meta">Business Solution / by David Dolean</span>
+                    <h3>Building a Brand That from Market Leaders</h3>
+                    <div class="blog-line"></div>
+                </div>
+            </div>
+
+            <!-- IMAGE CAROUSEL -->
+            <div class="blog-image-carousel">
+                <div class="carousel-track">
+                    <div class="carousel-img">
+                        <img src="images/blog1-4.png">
+                    </div>
+                    <div class="carousel-img">
+                        <img src="images/blog2-5.png">
+                    </div>
+                    <div class="carousel-img">
+                        <img src="images/blog3-6.png">
+                    </div>
+                    <div class="carousel-img">
+                        <img src="images/blog1-4.png">
+                    </div>
+                    <div class="carousel-img">
+                        <img src="images/blog2-5.png">
+                    </div>
+                    <div class="carousel-img">
+                        <img src="images/blog3-6.png">
+                    </div>
+                </div>
+
+                <div class="carousel-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                    <span class="dot" data-index="3"></span>
+                    <span class="dot" data-index="4"></span>
+                    <span class="dot" data-index="5"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-map-section">
+        <div class="container">
+            <div class="contact-card">
+
+                <!-- LEFT: MAP -->
+                <div class="contact-map">
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps?ll=23.7808875,90.2792371&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <a class="view-map-link" href="https://www.google.com/maps?q=23.7808875,90.2792371" target="_blank">
+                            View larger map
+                        </a>
+                    </div>
+                </div>
+
+                <!-- RIGHT: CONTACT INFO -->
+                <div class="contact-info">
+                    <h2>Contact Us</h2>
+                    <span class="line"></span>
+
+                    <div class="info-item">
+                        <div class="icon">
+                            <i class="fa fa-phone" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <p>Call Us 24/7</p>
+                            <strong>(+256) 2145.2156</strong>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <p>Work with us</p>
+                            <strong>info@invena.com</strong>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <p>Our Location</p>
+                            <strong>125 Town United State</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <!-- Opening Hours -->
+                <div class="footer-box opening-hours">
+                    <h3>Opening Hours</h3>
+                    <span class="footer-line"></span>
+
+                    <ul>
+                        <li>
+                            <span>Week Days</span>
+                            <strong>09.00 - 24:00</strong>
+                        </li>
+                        <li>
+                            <span>Saturday</span>
+                            <strong>08:00 - 03:00</strong>
+                        </li>
+                        <li>
+                            <span>Sunday</span>
+                            <strong>Day Off</strong>
+                        </li>
+                    </ul>
+
+                    <a href="#" class="footer-btn">Contact Us</a>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-box">
+                    <h3>Quick Links</h3>
+                    <span class="footer-line"></span>
+
+                    <div class="footer-links">
+                        <ul>
+                            <li><a href="#">Forum Support</a></li>
+                            <li><a href="#">Help & FAQ</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Pricing & Plans</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">My Account</a></li>
+                            <li><a href="#">Our Company</a></li>
+                            <li><a href="#">Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Get Updates -->
+                <div class="footer-box get-updates">
+                    <h3>Get Updates</h3>
+                    <span class="footer-line"></span>
+
+                    <p class="footer-text">
+                        Sign up for our latest news & articles. We won’t give you spam mails.
+                    </p>
+
+                    <form class="footer-form">
+                        <input type="email" placeholder="Enter Email Address">
+                        <button type="submit">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    </form>
+
+                    <small>Note: We do not publish your email</small>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Invena – Copyright 2026. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- TOP SLIDE PANEL -->
+    <div class="side-panel" id="sidePanel">
+        <button class="panel-close" id="closePanel">
+        <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="panel-content">
+            <img src="images/logo.png" class="panel-logo" alt="">
+
+            <p>
+                We must explain to you how all seds this mistakes idea denouncing pleasures and praising account.
+            </p>
+
+            <h4>Get In Touch</h4>
+            <ul class="panel-contact">
+                <li><i class="fa-solid fa-phone"></i> +8801234566789</li>
+                <li><i class="fa-solid fa-envelope"></i> example@gmail.com</li>
+                <li><i class="fa-solid fa-location-dot"></i> 13/A, New Pro State, NYC</li>
+            </ul>
+        </div>
+    </div>
+    <div class="panel-overlay" id="panelOverlay"></div>
+
+    <button id="backToTop">
+    ↑
+</button>
+    <script src="script/script.js"></script>
+</body>
+
+</html>
